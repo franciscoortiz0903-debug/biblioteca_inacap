@@ -16,6 +16,7 @@ __pycache__/
 *.db
 *.sql
 !configurar_mysql.sql
+!base_datos/*.sql
 
 # Registros
 *.log

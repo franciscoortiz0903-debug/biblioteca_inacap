@@ -5,7 +5,7 @@ Ejecuta los archivos SQL de esta carpeta en el siguiente orden exacto
 (puedes copiar y pegar su contenido en MySQL Workbench, phpMyAdmin o terminal):
 
 1. 01_crear_usuario_admin.sql
-   -> Crea el usuario 'admin_biblioteca' con contraseña 'Inacap2026!' y le otorga
+   -> Crea el usuario 'admin_biblioteca' con contraseña 'CAMBIAR_ESTA_CLAVE' y le otorga
       permisos completos sobre la base de datos.
    -> Nota: Verifica que estas credenciales coincidan con el archivo .env del proyecto.
 
