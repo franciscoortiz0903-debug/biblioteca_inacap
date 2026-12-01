@@ -1,0 +1,39 @@
+# Entornos virtuales
+.venv/
+venv/
+__pycache__/
+
+# Python
+*.py[cod]
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Bases de datos y volcados
+*.sqlite3
+*.db
+*.sql
+!configurar_mysql.sql
+
+# Registros
+*.log
+
+# Respaldos y copias antiguas
+*.bak*
+*.backup*
+backup*/
+respaldos*/
+informes_auditoria/
+.gitignore.respaldo_*
+
+# Archivos temporales y herramientas
+.pytest_cache/
+.coverage
+htmlcov/
+staticfiles/
+localhost.crt
+localhost.key
+media/
+.DS_Store

@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block content %}<h1>Administración de cuentas</h1><table><tr><th>Nombre</th><th>Correo</th><th>Perfil</th><th>Estado</th><th>Acción</th></tr>
+{% for u in usuarios %}<tr><td>{{u.nombre}}</td><td>{{u.email}}</td><td>{{u.get_rol_display}}</td><td>{% if u.bloqueada %}Bloqueada{% elif u.is_active %}Activa{% else %}Inactiva{% endif %}</td><td>{% if u.bloqueada %}<a href="{% url 'accounts:desbloquear' u.pk %}">Desbloquear</a>{% endif %}</td></tr>{% endfor %}</table>{% endblock %}

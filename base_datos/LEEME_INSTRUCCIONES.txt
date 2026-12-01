@@ -1,0 +1,22 @@
+INSTRUCCIONES PARA CONFIGURAR LA BASE DE DATOS (MySQL)
+======================================================
+
+Ejecuta los archivos SQL de esta carpeta en el siguiente orden exacto
+(puedes copiar y pegar su contenido en MySQL Workbench, phpMyAdmin o terminal):
+
+1. 01_crear_usuario_admin.sql
+   -> Crea el usuario 'admin_biblioteca' con contraseña 'Inacap2026!' y le otorga
+      permisos completos sobre la base de datos.
+   -> Nota: Verifica que estas credenciales coincidan con el archivo .env del proyecto.
+
+2. 02_crear_base_de_datos.sql
+   -> Crea la base de datos 'biblioteca_inacap' y sus tablas principales.
+
+3. 03_insertar_datos.sql
+   -> Inserta registros de prueba (categorías, usuarios, libros y un préstamo).
+
+NOTA SI USAS DJANGO (ORM):
+Si tu proyecto gestiona las tablas mediante Django (models.py), después de ejecutar
+el archivo 01 y crear la base de datos vacía, puedes ejecutar en tu terminal:
+   python manage.py migrate
+   python manage.py createsuperuser

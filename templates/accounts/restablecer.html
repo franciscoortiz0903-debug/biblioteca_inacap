@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<section class="form-card"><h1>Definir nueva contraseña</h1><form method="post">{% csrf_token %}<label>Nueva contraseña<input type="password" name="password" required minlength="12"></label><button class="button">Guardar</button></form></section>{% endblock %}

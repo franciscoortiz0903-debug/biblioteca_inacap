@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<section class="form-card"><h1>Configuración de biblioteca</h1><p>Los cambios no alteran las condiciones históricas de préstamos ya registrados.</p><form method="post">{% csrf_token %}{{form.as_p}}<button class="button">Guardar parámetros</button></form></section>{% endblock %}

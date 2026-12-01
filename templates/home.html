@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Inicio | Biblioteca INACAP{% endblock %}
+{% block content %}
+<section class="hero"><p class="eyebrow">Sistema de Gestión de Biblioteca</p><h1>Bienvenido a la Biblioteca INACAP</h1>
+<p>Consulta materiales, disponibilidad, préstamos y reservas desde un solo lugar.</p>
+<a class="button" href="{% url 'catalogo:lista' %}">Explorar catálogo</a>
+{% if not user.is_authenticated %}<a class="button secondary" href="{% url 'accounts:login' %}">Ingresar</a>{% endif %}
+</section>
+<div class="grid">
+<article class="panel"><h2>Catálogo</h2><p>Busca por título, autor, ISBN o materia.</p></article>
+<article class="panel"><h2>Préstamos</h2><p>Revisa vencimientos y renovaciones.</p></article>
+<article class="panel"><h2>Reservas</h2><p>Solicita materiales que no estén disponibles.</p></article>
+</div>
+{% endblock %}
